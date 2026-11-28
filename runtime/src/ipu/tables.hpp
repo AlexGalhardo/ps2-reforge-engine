@@ -2,7 +2,7 @@
 
 #include <cstdint>
 
-// adapted from Play! (BSD-2-Clause), see NOTICE in this directory
+// adapted from Play! (BSD-2-Clause), see NOTICE in this directory and THIRD_PARTY_NOTICES.md at the repository root
 namespace ps2::ipu::tables {
 
 struct Vlc {

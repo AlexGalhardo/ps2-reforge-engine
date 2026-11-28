@@ -1,6 +1,7 @@
 #include "ipu.hpp"
 
 #include "idct.hpp"
+// The MPEG-2 code tables of tables.hpp are adapted from Play! (BSD 2-clause): see NOTICE in this directory and THIRD_PARTY_NOTICES.md.
 #include "tables.hpp"
 #include "../dmac.hpp"
 #include "../hw.hpp"

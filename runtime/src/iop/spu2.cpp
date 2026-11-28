@@ -246,6 +246,7 @@ void check_irq(std::uint32_t address, std::uint32_t words) {
 // samples = false reads only the block's header (its flags and where the next block is), for a voice whose envelope has stopped:
 // its samples are never heard, and a key on decodes the voice afresh.
 void decode_block(Voice &v, std::int16_t *out, bool samples = true) {
+// The five coefficient pairs of the PlayStation SPU ADPCM filters, as given in public hardware documentation.
     static const int kFilter[5][2] = {{0, 0}, {60, 0}, {115, -52}, {98, -55}, {122, -60}};
     const std::uint16_t *const ram = g_ram.data();
     const std::uint32_t at = v.next & kRamMask;

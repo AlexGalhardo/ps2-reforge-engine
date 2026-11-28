@@ -136,6 +136,9 @@ std::uint32_t g_off32[32][64], g_offz32[32][64];
 std::uint32_t g_off16[64][64], g_off16s[64][64], g_offz16[64][64], g_offz16s[64][64];
 std::uint32_t g_off8[64][128], g_off4[128][128];
 
+// The block tables below (kBlock32 to kColumnWord) have the same values as the memory swizzle tables of Play! (BSD 2-clause,
+// Copyright (c) 2006-2026 Jean-Philip Desjardins). They are credited conservatively: the notice text is in runtime/src/ipu/NOTICE and
+// in THIRD_PARTY_NOTICES.md.
 const int kBlock32[4][8] = {{0, 1, 4, 5, 16, 17, 20, 21}, {2, 3, 6, 7, 18, 19, 22, 23}, {8, 9, 12, 13, 24, 25, 28, 29}, {10, 11, 14, 15, 26, 27, 30, 31}};
 const int kBlockZ32[4][8] = {{24, 25, 28, 29, 8, 9, 12, 13}, {26, 27, 30, 31, 10, 11, 14, 15}, {16, 17, 20, 21, 0, 1, 4, 5}, {18, 19, 22, 23, 2, 3, 6, 7}};
 const int kColumn32[2][8] = {{0, 1, 4, 5, 8, 9, 12, 13}, {2, 3, 6, 7, 10, 11, 14, 15}};

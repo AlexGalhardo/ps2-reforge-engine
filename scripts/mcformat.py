@@ -24,6 +24,9 @@ HH:MM:SS" sets the clock written into the directory entries (the console clock i
 give the same file.
 """
 
+# Credit: the ECC and card layout rules follow mymc by Ross Ridge (public domain according to its source files; the licence of its
+# repository is to be confirmed) and the memory card module of ps2sdk (Academic Free License 2.0); see THIRD_PARTY_NOTICES.md.
+
 import argparse
 import os
 import struct

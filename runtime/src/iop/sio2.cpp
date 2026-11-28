@@ -249,6 +249,8 @@ bool exists(const std::string &file) {
 
 // ---- is a card whole? ----
 
+// Credit: the ECC algorithm follows mymc by Ross Ridge (its source files say public domain; the licence of its repository is to be
+// confirmed, see THIRD_PARTY_NOTICES.md) and the memory card module of ps2sdk (Academic Free License 2.0).
 // The three ECC bytes of 128 bytes of a page ([mymc] ps2mc_ecc.py _ecc_calculate, [mcman] McDataChecksum; scripts/mcformat.py has
 // the same in Python, with the sources): column parity from 0x77 over the bits of every byte under the masks 55 33 0F / AA CC F0,
 // line parity from 0x7F over the index of every byte whose bits have odd parity (~index for the first byte, index for the second).

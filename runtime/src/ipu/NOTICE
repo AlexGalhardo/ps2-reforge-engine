@@ -24,3 +24,6 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
 LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY 
 OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH 
 DAMAGE. 
+
+The memory swizzle block tables in runtime/src/gs/gs.cpp (kBlock32 to kColumnWord) have the same values as those of Play! and are credited here
+conservatively. See also THIRD_PARTY_NOTICES.md at the repository root.

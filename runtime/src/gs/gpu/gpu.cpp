@@ -1491,6 +1491,8 @@ bool inflate_rfc1951(const std::uint8_t *src, std::size_t src_len, std::vector<s
         }
         return -1;
     };
+// The RFC 1951 length and distance tables below are the ones of puff.c, Copyright (C) 2002-2013 Mark Adler (zlib-style licence, this is an
+// altered version; the full notice sits before inflate_rfc1951 and in THIRD_PARTY_NOTICES.md).
     static const int kLenBase[29] = {3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 19, 23, 27, 31, 35, 43, 51, 59, 67, 83, 99, 115, 131, 163, 195, 227, 258};
     static const int kLenExtra[29] = {0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0};
     static const int kDistBase[30] = {1, 2, 3, 4, 5, 7, 9, 13, 17, 25, 33, 49, 65, 97, 129, 193, 257, 385, 513, 769, 1025, 1537, 2049, 3073, 4097, 6145, 8193, 12289, 16385, 24577};
@@ -1758,6 +1760,8 @@ bool write_png_rgba(const std::string &path, std::uint32_t w, std::uint32_t h, c
         else if (sym <= 279) put_huff(static_cast<std::uint32_t>(sym - 256), 7);
         else put_huff(0xC0u + static_cast<std::uint32_t>(sym - 280), 8);
     };
+// The RFC 1951 length and distance tables below are the ones of puff.c, Copyright (C) 2002-2013 Mark Adler (zlib-style licence, this is an
+// altered version; the full notice sits before inflate_rfc1951 and in THIRD_PARTY_NOTICES.md).
     static const int kLenBase[29] = {3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 19, 23, 27, 31, 35, 43, 51, 59, 67, 83, 99, 115, 131, 163, 195, 227, 258};
     static const int kLenExtra[29] = {0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0};
     static const int kDistBase[30] = {1, 2, 3, 4, 5, 7, 9, 13, 17, 25, 33, 49, 65, 97, 129, 193, 257, 385, 513, 769, 1025, 1537, 2049, 3073, 4097, 6145, 8193, 12289, 16385, 24577};
