@@ -429,7 +429,8 @@ which also runs on macOS and in the browser; its README explains how the recompi
 
 MIT, see [LICENSE](LICENSE): the original copyright is Samir Nuri's, and my changes are under the same license. The VLC
 tables of the MPEG decoder are adapted from [Play!](https://github.com/jpd002/Play-) (BSD 2-clause, notice in
-`runtime/src/ipu/NOTICE`). wgpu-native, SDL2 and the build tools are downloaded from their own release pages, not shipped.
+`runtime/src/ipu/NOTICE`). The full list of third-party material, with its licences and where it sits in the tree, is in
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). wgpu-native, SDL2 and the build tools are downloaded from their own release pages, not shipped.
 PCSX2's patch files are downloaded to your PC when you ask for them, not shipped.
 
 I wrote much of the code with the help of an AI coding assistant (Claude Code) and checked it with the test suite and my
